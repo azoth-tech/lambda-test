@@ -1,0 +1,31 @@
+{
+  "customer_name": "Jane Smith",
+  "customer_email": "jane.smith@example.com",
+  "customer_phone": "+1-555-123-4567",
+  "shipping_address": "456 Oak Avenue, Apartment 3B, San Francisco, CA 94102",
+  "billing_address": "456 Oak Avenue, Apartment 3B, San Francisco, CA 94102",
+  "total_amount": 149.97,
+  "currency": "USD",
+  "status": "pending",
+  "notes": "Gift wrap requested - birthday present",
+  "items": [
+    {
+      "product_name": "Wireless Bluetooth Headphones",
+      "product_sku": "AUDIO-WH-001",
+      "quantity": 1,
+      "unit_price": 79.99
+    },
+    {
+      "product_name": "Phone Case - Black",
+      "product_sku": "ACC-PC-BLK",
+      "quantity": 2,
+      "unit_price": 24.99
+    },
+    {
+      "product_name": "USB-C Cable 6ft",
+      "product_sku": "ACC-CABLE-6",
+      "quantity": 1,
+      "unit_price": 19.99
+    }
+  ]
+}
